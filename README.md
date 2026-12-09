@@ -61,7 +61,7 @@ A MERN social networking application for connecting with other users, sharing po
 
 [Source code](https://github.com/akil9979/ConnectHub) · [Live demo](https://connecthub-frontend-00l6.onrender.com)
 
-<a href="https://connecthub-frontend-00l6.onrender.com"><img src="assets/connecthub-login.webp" alt="ConnectHub sign-in interface" width="100%" /></a>
+<a href="https://connecthub-frontend-00l6.onrender.com"></a>
 
 **Tech:** MongoDB, Express.js, React, Node.js, Socket.IO, JWT, bcrypt, Cloudinary, Multer
 
