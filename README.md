@@ -43,7 +43,7 @@ A real-time multiplayer arena for competitive, turn-based games, starting with T
 
 [Source code](https://github.com/akil9979/Multiplayer-Tic-Tac-Toe) · [Live demo](https://playhub-multiplayer-arena-1.onrender.com)
 
-<a href="https://playhub-multiplayer-arena-1.onrender.com"><img src="assets/playhub-preview.gif" alt="Animated preview of PlayHub landing page and game selection" width="100%" /></a>
+<a href="https://playhub-multiplayer-arena-1.onrender.com"></a>
 
 **Tech:** React, TypeScript, Redux Toolkit, Tailwind CSS, Node.js, Express.js, Socket.IO, PostgreSQL, Neon, Render
 
